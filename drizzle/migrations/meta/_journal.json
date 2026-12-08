@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796654559142,
+      "tag": "0000_sibantu_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796654609217,
+      "tag": "0001_sibantu_demo_accounts",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796655491382,
+      "tag": "0002_batasi_lihat_jenis_bantuan",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796656132801,
+      "tag": "0003_wallet_dan_transaksi_blockchain",
+      "breakpoints": true
+    }
+  ]
+}

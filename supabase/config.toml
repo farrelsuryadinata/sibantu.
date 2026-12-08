@@ -1,0 +1,4 @@
+project_id = "svubcuhiuotkrdiczali"
+
+[functions.groq-chat]
+verify_jwt = true
